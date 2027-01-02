@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#f4e8d1" />
   <link rel="icon" type="image/png" href="assets/kilai-logo-brown.png" />
-  <title>Kilai — People to People. Where Connections Grow.</title>
+  <title>Kilai | Startup Introductions for Founders and Teams</title>
   <meta
     name="description"
-    content="Kilai is a People-to-People (P2P) connection network designed to bridge the gap between people who need something and people who can make it happen."
+    content="Find a co-founder, talk to a mentor or reach a pilot customer. Kilai helps startup founders request introductions for specific business needs."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,6 +17,22 @@
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
+  <meta name="kilai-release" content="new-year-2027" />
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kilai | Startup Introductions for Founders and Teams">
+  <meta property="og:description" content="Find a co-founder, talk to a mentor or reach a pilot customer. Kilai helps startup founders request introductions for specific business needs.">
+  <meta property="og:image" content="https://clubmanger-c6b3d.web.app/assets/kilai-step-01.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="launch.css">
+  <link rel="stylesheet" href="radio.css">
+  <link rel="canonical" href="https://clubmanger-c6b3d.web.app/">
+  <meta property="og:url" content="https://clubmanger-c6b3d.web.app/">
+  <meta property="og:site_name" content="Kilai">
+  <meta name="twitter:title" content="Kilai | Startup Introductions for Founders and Teams">
+  <meta name="twitter:description" content="Find a co-founder, talk to a mentor or reach a pilot customer. Kilai helps startup founders request introductions for specific business needs.">
+  <meta name="twitter:image" content="https://clubmanger-c6b3d.web.app/assets/kilai-step-01.webp">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://clubmanger-c6b3d.web.app/#organization","name":"Kilai","url":"https://clubmanger-c6b3d.web.app/","email":"admin@kilai.tech","logo":"https://clubmanger-c6b3d.web.app/assets/kilai-logo-brown.png"},{"@type":"WebSite","@id":"https://clubmanger-c6b3d.web.app/#website","name":"Kilai","url":"https://clubmanger-c6b3d.web.app/","publisher":{"@id":"https://clubmanger-c6b3d.web.app/#organization"}},{"@type":"WebPage","name":"Kilai | Startup Introductions for Founders and Teams","url":"https://clubmanger-c6b3d.web.app/","description":"Find a co-founder, talk to a mentor or reach a pilot customer. Kilai helps startup founders request introductions for specific business needs.","inLanguage":"en","isPartOf":{"@id":"https://clubmanger-c6b3d.web.app/#website"}}]}</script>
+  <link rel="stylesheet" href="founders.css">
 </head>
 <body>
   <!-- 80s/90s Analog Film Grain, Vintage Speckles & Aged Print Vignette -->
@@ -30,9 +46,9 @@
   <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Announcement">
     <div class="announcement-inner">
       <p class="announcement-text">
-        <span class="issue-stamp">P2P EDITION</span>
-        <span>People to People. Where Connections Grow.</span>
-        <a class="announcement-link" href="students.html">Explore Student Network &rarr;</a>
+        <span class="issue-stamp">NEW YEAR 2027</span>
+        <span>Happy New Year from Kilai!</span>
+        <a class="announcement-link" href="#founder-examples">See founder examples &rarr;</a>
       </p>
       <button
         type="button"
@@ -65,12 +81,15 @@
         <li><a href="#what-is-kilai">About Kilai</a></li>
         <li><a href="#who-we-connect">Who We Connect</a></li>
         <li><a href="#how-it-works">How It Works</a></li>
-        <li><a href="students.html">Student Network</a></li>
-        <li><a href="#vision">Our Vision</a></li>
+        <li><a href="#founder-examples">Founder Examples</a></li>
       </ul>
 
       <div class="nav-right">
-        <a href="#get-started" class="nav-cta" data-select-intent="join">Join the Network</a>
+        <a class="student-entry" href="students.html" aria-label="Students — open the Kilai Student Network">
+          <svg aria-hidden="true" width="22" height="20" viewBox="0 0 26 22" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linejoin="round"><path d="M1 7L13 1L25 7L13 13Z M6 10V16Q13 22 20 16V10 M24 8V17"/></svg>
+          Students <span aria-hidden="true">↗</span>
+        </a>
+        <a href="#get-started" class="nav-cta">Contact Kilai</a>
         <button
           type="button"
           class="menu-trigger"
@@ -118,20 +137,18 @@
 
       <ul class="drawer-links" role="list">
         <li><a href="#what-is-kilai" class="drawer-link"><span class="mono-idx">02</span> About Kilai</a></li>
-        <li><a href="#philosophy" class="drawer-link"><span class="mono-idx">03</span> Our Philosophy</a></li>
-        <li><a href="#who-we-connect" class="drawer-link"><span class="mono-idx">04</span> Who We Connect</a></li>
-        <li><a href="#how-it-works" class="drawer-link"><span class="mono-idx">05</span> How Kilai Works</a></li>
-        <li><a href="#kilai-network" class="drawer-link"><span class="mono-idx">06</span> The Kilai Network</a></li>
-        <li><a href="students.html" class="drawer-link"><span class="mono-idx">07</span> Student Network</a></li>
-        <li><a href="#vision" class="drawer-link"><span class="mono-idx">08</span> Our Vision</a></li>
+        <li><a href="#who-we-connect" class="drawer-link"><span class="mono-idx">03</span> Who We Connect</a></li>
+        <li><a href="#how-it-works" class="drawer-link"><span class="mono-idx">04</span> How Kilai Works</a></li>
+        <li><a href="students.html" class="drawer-link"><span class="mono-idx">05</span> Student Network</a></li>
+        <li><a href="#founder-examples" class="drawer-link"><span class="mono-idx">↗</span> Founder Examples</a></li>
       </ul>
 
       <div class="drawer-actions">
-        <a href="#get-started" class="btn btn-primary drawer-cta" data-select-intent="requirement">
-          Find Your Connection
+        <a href="#how-it-works" class="btn btn-primary drawer-cta" >
+          How It Works
         </a>
-        <a href="#get-started" class="btn btn-secondary drawer-cta" data-select-intent="join">
-          Join the Network
+        <a href="#get-started" class="btn btn-secondary drawer-cta">
+          Contact Kilai
         </a>
       </div>
     </div>
@@ -145,22 +162,46 @@
       <div class="container hero-static-inner hero-minigrid-inner">
         <div class="hero-copy-block hero-copy-centered">
           <h1 class="hero-title hero-title-solo retro-display-light" id="hero-title">
-            <span class="hero-line-nowrap">The right people.</span><br />
-            <span class="retro-italic-light hero-line-nowrap">The right connections.</span>
+            <span class="hero-line-nowrap">Building a startup?</span><br />
+            <span class="retro-italic-light hero-line-nowrap hero-ink">Meet your people.<svg aria-hidden="true" viewBox="0 0 460 28" preserveAspectRatio="none"><path pathLength="1" d="M6 22Q125 -3 450 9Q282 6 109 22" stroke="#c45124" stroke-width="5" stroke-linecap="round" fill="none"/></svg></span>
           </h1>
           <p class="hero-subnote hero-subnote-solo">
-            We believe the world doesn’t need more disconnected networks. It needs better connections.
+            Kilai helps founders meet potential co-founders, experienced mentors and early customers. Tune the dial to draft an introduction request.
           </p>
           <div class="hero-actions hero-actions-solo">
-            <a href="#get-started" class="btn btn-dark" data-select-intent="requirement">
-              Find Your Connection
-            </a>
-            <a href="#get-started" class="btn btn-cream-outline" data-select-intent="join">
-              Join the Network
-            </a>
-          </div>
-          <p class="chapter-closing-line chapter-closing-solo"><em>People connect. Possibilities grow.</em></p>
+  <button type="button" id="spin-radio" class="btn btn-dark" aria-controls="kilai-radio"><svg aria-hidden="true" width="21" height="16" viewBox="0 0 21 16" fill="currentColor"><path d="M1 1v14l9-7zm9 0v14l9-7zM19 1h2v14h-2z"/></svg> Next channel</button>
+  <a href="#founder-examples" class="btn btn-cream-outline">See examples ↓</a>
+</div>
+          <a class="campus-invite" href="students.html">Still in college? <strong>Explore the Student Network ↗</strong></a>
         </div>
+        <section id="kilai-radio" aria-labelledby="radio-title" tabindex="-1">
+          <div class="radio-top"><span>✳ KILAI FM</span><span class="radio-grille" aria-hidden="true"></span><span id="channel">CH 01</span></div>
+          <div class="radio-face">
+            <div class="radio-scale">
+              <div class="radio-ticks"></div>
+              <span>01</span><span>02</span><span>03</span><span>04</span>
+              <i></i>
+              <input id="radio-slider" type="range" min="0" max="3" step="1" value="0" aria-label="Tune the connection dial" aria-valuetext="Founder">
+            </div>
+            <button class="radio-knob" type="button" aria-label="Tune to the next connection" title="Next connection"><span aria-hidden="true"></span></button>
+          </div>
+          <h2 id="radio-title">I’d like to meet a…</h2>
+          <div class="presets" role="group" aria-label="Choose who to meet">
+            <button type="button" aria-pressed="true">Founder</button>
+            <button type="button" aria-pressed="false">Mentor</button>
+            <button type="button" aria-pressed="false">Builder</button>
+            <button type="button" aria-pressed="false">Customer</button>
+          </div>
+          <div class="radio-note">
+            <label for="intro-note">Your intro request · Edit me</label>
+            <textarea id="intro-note" maxlength="480" rows="3" required>I’m building software for local retailers. Could you introduce me to a founder who has sold to small shops?</textarea>
+            <div class="radio-bottom">
+              <button type="button" id="new-idea">↻ New idea</button>
+              <a id="open-intro" href="mailto:admin@kilai.tech">Open email draft &nearr;</a>
+            </div>
+          </div>
+          <p id="radio-status" role="status">Edit your message, then send it in your email app.</p>
+        </section>
       </div>
 
       <a
@@ -192,19 +233,10 @@
               A network built <span class="retro-italic-pop">around people.</span>
             </h2>
             <div class="prose-stack">
-              <p>
-                Kilai is a People-to-People (P2P) connection network designed to bridge the gap between people who need something and people who can make it happen.
-              </p>
-              <p>
-                From individuals seeking collaborators to startups looking for talent, from professionals offering their expertise to agencies seeking partnerships — Kilai makes meaningful connections possible.
-              </p>
-              <p>
-                We don’t believe opportunities should remain limited by who you already know.
-              </p>
-              <p class="prose-strong">
-                We believe the right connection can open an entirely new possibility.
-              </p>
-            </div>
+  <p>A founder testing a prototype needs honest feedback. A team preparing to launch might need a designer for two weeks. The right introduction starts with a specific question.</p>
+  <p>Tell Kilai what you have in mind. We’ll look for someone whose interests fit and ask if they’d like an introduction.</p>
+  <p class="prose-strong">Choose a branch to see where you fit.</p>
+</div>
           </div>
 
           <!-- Interactive Branching Kilai Tree (Cream & Warm Bark on Mahogany Brown) -->
@@ -446,53 +478,22 @@
       </div>
     </section>
 
-    <!-- 03. OUR PHILOSOPHY (Warm Cream Parchment Section) -->
-    <section class="section section-cream-alt" id="philosophy" aria-labelledby="philosophy-title">
-      <div class="container">
-        <div class="editorial-split">
-          <div class="editorial-heading-col">
-            <p class="section-label"><span class="mono-idx">03</span> Our philosophy</p>
-            <h2 class="section-title retro-display-light" id="philosophy-title">
-              Different people. Different capabilities. <span class="retro-italic-light">One connected network.</span>
-            </h2>
-          </div>
-
-          <div class="philosophy-card">
-            <div class="prose-stack">
-              <p>
-                A student might have the skills a startup needs.<br />
-                A startup might have an opportunity waiting for the right person.<br />
-                An agency might need another agency to collaborate with.<br />
-                An individual might have exactly what someone else is searching for.
-              </p>
-              <p>
-                The possibilities are everywhere. Sometimes, all they need is a bridge.
-              </p>
-              <p class="prose-strong">
-                That’s where Kilai comes in.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 04. WHO WE CONNECT (Deep Espresso Section) -->
     <section class="section section-dark" id="who-we-connect" aria-labelledby="connect-title">
       <div class="container">
         <div class="section-header">
-          <p class="section-label"><span class="mono-idx">04</span> Who we connect</p>
+          <p class="section-label"><span class="mono-idx">03</span> Who we connect</p>
           <h2 class="section-title retro-poster-heading" id="connect-title">
-            Connections have no boundaries.
+            Who can help you build?
           </h2>
         </div>
 
         <div class="connect-grid">
           <article class="card card-dark">
             <span class="mono-idx">01</span>
-            <h3 class="card-title">Individuals</h3>
+            <h3 class="card-title">Fellow founders</h3>
             <p class="card-body">
-              Connect with people who share your interests, needs, skills or ambitions.
+              Compare notes with a founder who has tackled your hiring, distribution or pricing problem.
             </p>
           </article>
 
@@ -500,7 +501,7 @@
             <span class="mono-idx">02</span>
             <h3 class="card-title">Startups</h3>
             <p class="card-body">
-              Find talent, collaborators and people who can help turn ideas into reality.
+              Find a complementary startup to test an integration or run a joint pilot.
             </p>
           </article>
 
@@ -508,7 +509,7 @@
             <span class="mono-idx">03</span>
             <h3 class="card-title">Businesses</h3>
             <p class="card-body">
-              Discover the right people and resources to support your business needs.
+              Speak with potential customers about how they buy, what slows them down and what a useful pilot would prove.
             </p>
           </article>
 
@@ -516,7 +517,7 @@
             <span class="mono-idx">04</span>
             <h3 class="card-title">Agencies</h3>
             <p class="card-body">
-              Build partnerships, collaborate on projects and expand your network.
+              Meet a team for a defined launch campaign, brand refresh or product build.
             </p>
           </article>
 
@@ -524,7 +525,7 @@
             <span class="mono-idx">05</span>
             <h3 class="card-title">Professionals &amp; Freelancers</h3>
             <p class="card-body">
-              Showcase your capabilities and discover opportunities to work with others.
+              Bring in a specialist to review an architecture decision, improve onboarding or test a sales process.
             </p>
           </article>
 
@@ -532,7 +533,7 @@
             <span class="mono-idx">06</span>
             <h3 class="card-title">Students</h3>
             <p class="card-body">
-              Connect with startups, explore real-world opportunities and become part of a wider professional community.
+              Offer a scoped student project with a named mentor, clear deliverables and a budget.
             </p>
           </article>
         </div>
@@ -544,13 +545,13 @@
       <div class="container">
         <div class="section-header-split">
           <div>
-            <p class="section-label"><span class="mono-idx">05</span> How Kilai works</p>
+            <p class="section-label"><span class="mono-idx">04</span> How Kilai works</p>
             <h2 class="section-title retro-display-light" id="how-title">
               From a need to a <span class="retro-italic-light">meaningful connection.</span>
             </h2>
           </div>
           <p class="section-lead emphasis-lead-light">
-            One connection can lead to many possibilities.
+            Start with a short email. Tell us what you want to do and who you hope to meet.
           </p>
         </div>
 
@@ -559,7 +560,7 @@
             <span class="mono-idx">01</span>
             <div class="step-stamp-frame">
               <img
-                src="assets/kilai-step-01.jpg"
+                src="assets/kilai-step-01.webp"
                 alt="Retro woodcut stamp of a megaphone broadcasting a signal card"
                 class="step-stamp-img"
                 width="600"
@@ -577,7 +578,7 @@
             <span class="mono-idx">02</span>
             <div class="step-stamp-frame">
               <img
-                src="assets/kilai-step-02.jpg"
+                src="assets/kilai-step-02.webp"
                 alt="Retro woodcut stamp of a pocket compass and connected network nodes"
                 class="step-stamp-img"
                 width="600"
@@ -587,7 +588,7 @@
             </div>
             <h3 class="step-title">Explore the Network</h3>
             <p class="step-body">
-              We understand your requirement and explore relevant people and capabilities across the Kilai network.
+              We look for someone with experience in your market, product stage or specific challenge.
             </p>
           </li>
 
@@ -595,7 +596,7 @@
             <span class="mono-idx">03</span>
             <div class="step-stamp-frame">
               <img
-                src="assets/kilai-step-03.jpg"
+                src="assets/kilai-step-03.webp"
                 alt="Retro woodcut stamp of two hands clasping over a connecting arch"
                 class="step-stamp-img"
                 width="600"
@@ -605,7 +606,7 @@
             </div>
             <h3 class="step-title">Make the Connection</h3>
             <p class="step-body">
-              We facilitate introductions between people whose needs and capabilities align.
+              We check whether the other person is interested before connecting you by email.
             </p>
           </li>
 
@@ -613,7 +614,7 @@
             <span class="mono-idx">04</span>
             <div class="step-stamp-frame">
               <img
-                src="assets/kilai-step-04.jpg"
+                src="assets/kilai-step-04.webp"
                 alt="Retro woodcut stamp of an ascending branching Kilai tree with warm fruits"
                 class="step-stamp-img"
                 width="600"
@@ -623,254 +624,66 @@
             </div>
             <h3 class="step-title">Grow Together</h3>
             <p class="step-body">
-              Turn an introduction into a collaboration, opportunity or lasting relationship.
+              Agree on a first call, a small test or a project brief. Set expectations for timing and cost together.
             </p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 06. THE KILAI NETWORK (Mahogany Brown Section) -->
-    <section class="section section-brown" id="kilai-network" aria-labelledby="network-title">
-      <div class="container">
-        <div class="ecosystem-layout">
-          <div class="ecosystem-copy">
-            <p class="section-label"><span class="mono-idx">06</span> The Kilai network</p>
-            <h2 class="section-title retro-display" id="network-title">
-              More than a platform. <span class="retro-italic-pop">A growing ecosystem.</span>
-            </h2>
-            <div class="prose-stack">
-              <p>
-                We envision a connected ecosystem where people don’t operate in isolation.
-              </p>
-              <p>
-                Kilai is building a network that brings together individuals, students, startups, professionals, businesses and communities.
-              </p>
-              <p>
-                As our network grows, so do the possibilities for collaboration, learning, opportunity and growth.
-              </p>
-              <p class="prose-strong">
-                A network that grows through people, powered by connections.
-              </p>
-            </div>
-          </div>
-
-          <div class="ecosystem-panel" aria-label="Connected participants in the Kilai network">
-            <div class="ecosystem-panel-head">
-              <span class="mono-meta">P2P DIRECTORY</span>
-              <span class="mono-meta">CONNECTED DOMAINS</span>
-            </div>
-            <ul class="ecosystem-nodes" role="list">
-              <li><span>Individuals</span><span class="mono-meta">Interests &amp; skills</span></li>
-              <li><span>Students</span><span class="mono-meta">Projects &amp; startups</span></li>
-              <li><span>Startups</span><span class="mono-meta">Talent &amp; builders</span></li>
-              <li><span>Professionals</span><span class="mono-meta">Capabilities &amp; work</span></li>
-              <li><span>Businesses</span><span class="mono-meta">Resources &amp; support</span></li>
-              <li><span>Communities</span><span class="mono-meta">Shared growth</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 07. KILAI STUDENT NETWORK (Warm Cream Section + Brown Checklist) -->
-    <section class="section section-cream-alt" id="student-network" aria-labelledby="student-title">
-      <div class="container">
-        <div class="student-panel">
-          <div class="student-main">
-            <p class="section-label"><span class="mono-idx">07</span> Kilai Student Network</p>
-            <h2 class="section-title retro-display-light" id="student-title">
-              Your campus is just the beginning.
-            </h2>
-            <div class="prose-stack">
-              <p>
-                We believe students shouldn’t have to wait until graduation to become part of the professional world.
-              </p>
-              <p>
-                Through the Kilai Student Network, we aim to connect students with startups, industry opportunities, collaborative projects and communities beyond their campuses.
-              </p>
-              <p>
-                Students can discover their interests, develop practical capabilities and connect with people who can help them grow.
-              </p>
-            </div>
-
-            <div class="student-campus-box">
-              <h3 class="campus-title">Bring Kilai to your campus.</h3>
-              <p class="campus-copy">
-                Become a part of building a connected student ecosystem.
-              </p>
-              <div class="campus-actions">
-                <a href="students.html" class="btn btn-dark">
-                  Explore Student Network
-                </a>
-                <a href="students.html#campus-lead" class="btn btn-cream-outline">
-                  Apply as Campus Lead
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="student-building">
-            <h3 class="building-heading">What we’re building</h3>
-            <ul class="building-list" role="list">
-              <li>College-based Kilai communities.</li>
-              <li>Student-led campus networks.</li>
-              <li>Skill and interest-based circles.</li>
-              <li>Connections with startups and businesses.</li>
-              <li>Real-world projects and opportunities.</li>
-              <li>Future institutional and college-club collaborations.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 08. OUR VISION (Deep Espresso Section) -->
-    <section class="section section-dark" id="vision" aria-labelledby="vision-title">
-      <div class="container">
-        <div class="vision-layout">
-          <div class="vision-heading-col">
-            <p class="section-label"><span class="mono-idx">08</span> Our vision</p>
-            <h2 class="section-title retro-display" id="vision-title">
-              A world where the right connection is <span class="retro-italic-pop">never out of reach.</span>
-            </h2>
-          </div>
-
-          <div class="prose-stack vision-prose">
-            <p>
-              We envision a future where opportunities are not restricted by geography, background or existing networks.
-            </p>
-            <p>
-              A future where people can discover one another, share capabilities and create possibilities together.
-            </p>
-            <p>
-              We want Kilai to become a bridge connecting people, communities and organizations across different domains.
-            </p>
-            <p class="prose-strong">
-              Our vision is not just to connect people. It’s to create a world that grows through connections.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 09. FINAL CALL TO ACTION (Warm Cream Section) -->
-    <section class="section section-cream section-cta-band" id="get-started" aria-labelledby="closing-title">
+    <section id="founder-examples" aria-labelledby="examples-title">
+<div class="container brief-layout">
+<div>
+<p class="brief-tag">05 &nbsp; / &nbsp; FOUNDER EXAMPLES</p>
+<h2 id="examples-title">What’s next for <em>your startup?</em></h2>
+<p>Pick the challenge you’re working on. See who could help and what to ask for in your first conversation.</p>
+<div class="brief-picker" role="group" aria-label="Startup challenge">
+<button aria-pressed="true">01 &nbsp; Test an idea</button>
+<button aria-pressed="false">02 &nbsp; Find a technical teammate</button>
+<button aria-pressed="false">03 &nbsp; Land a pilot customer</button>
+<button aria-pressed="false">04 &nbsp; Improve onboarding</button>
+</div>
+</div>
+<div class="brief-sheet">
+<div class="brief-tag">KILAI &nbsp; ✳ &nbsp; SAMPLE INTRODUCTION</div>
+<svg viewBox="0 0 420 132" aria-hidden="true" fill="none" stroke="#392216" stroke-width="3">
+<path id="signal-path" d="M51 78 C112 78 123 18 199 60 S296 110 368 60" stroke="#a43a18" stroke-dasharray="7 6"/>
+<circle cx="50" cy="78" r="34" fill="#ffac59"/><circle cx="368" cy="60" r="34" fill="#9ecbbb"/>
+<path d="M50 54v48M26 78h48M33 61l34 34M33 95l34-34"/>
+<circle cx="368" cy="51" r="10"/><path d="M348 79q20-35 40 0"/>
+<circle id="signal-dot" r="9" fill="#de592d" cx="0" cy="0"/>
+</svg>
+<div aria-live="polite" id="brief-copy"><h3>Meet an operator</h3><p>Talk to someone who handles the task you want to simplify. Ask them to walk you through the last time they did it.</p>
+<blockquote>We’re designing a stock tracker for small shops. Could you introduce us to a shop owner for a 20-minute conversation about how they reorder supplies?</blockquote></div>
+<a class="btn btn-dark" id="brief-mail" href="mailto:admin@kilai.tech">Edit in your email app ↗</a>
+</div></div></section>
+<section class="founder-faq"><div class="container brief-layout"><h2>Before you <em>reach out.</em></h2>
+<div><details open><summary>What should I include?</summary><p>Share your startup’s name, who you serve, what you’ve tried and one question you’d like to answer. For project work, include a timeline, scope and budget range.</p></details>
+<details><summary>Can I ask for a co-founder introduction?</summary><p>Yes. Tell us what you bring, what’s missing and how much time you can commit. A small trial project is a good way to explore working together.</p></details>
+<details><summary>What happens after I send the email?</summary><p>Kilai reviews your request and looks for a relevant connection. If someone is interested, we can arrange an introduction. A match isn’t guaranteed.</p></details>
+<details><summary>Can my startup work with students?</summary><p>Yes. Describe a project, what the student will learn, who will supervise it and how compensation works. <a href="club.html#partner">Explore a campus partnership →</a></p></details>
+</div></div></section>
+<section class="section section-cream section-cta-band" id="get-started" aria-labelledby="closing-title">
       <div class="container">
         <div class="closing-panel">
-          <div class="closing-copy">
-            <p class="section-label"><span class="mono-idx">09</span> Connect with Kilai</p>
-            <h2 class="closing-title retro-display-light" id="closing-title">
-              Every great opportunity starts with a <span class="retro-italic-light">connection.</span>
-            </h2>
-            <p class="closing-subtitle">
-              Whether you’re looking for someone, offering something or simply exploring possibilities, there’s a place for you in the Kilai network.
-            </p>
-            <p class="closing-lead-note">
-              Let’s find the connection that moves you forward.
-            </p>
-
-            <div class="closing-cta-buttons">
-              <button type="button" class="btn btn-dark" data-select-intent="requirement">
-                Find Your Connection
-              </button>
-              <button type="button" class="btn btn-cream-outline" data-select-intent="join">
-                Become Part of Kilai
-              </button>
-            </div>
+          <div>
+            <p class="section-label"><span class="mono-idx">06</span> Connect with Kilai</p>
+            <h2 class="closing-title retro-display-light" id="closing-title">Who would you like to <span class="retro-italic-light">meet?</span></h2>
+            <p class="closing-subtitle">Tell us a little about yourself, what you’re working on and who could help. If you’re offering a skill, tell us what you’d like to contribute.</p>
           </div>
-
-          <form class="closing-form" id="interest-form" novalidate>
-            <div class="intent-tabs" role="tablist" aria-label="Choose how you want to connect">
-              <button
-                type="button"
-                role="tab"
-                class="intent-tab is-active"
-                aria-selected="true"
-                data-intent="requirement"
-              >
-                Submit a Requirement
-              </button>
-              <button
-                type="button"
-                role="tab"
-                class="intent-tab"
-                aria-selected="false"
-                data-intent="capabilities"
-              >
-                Offer Your Capabilities
-              </button>
-              <button
-                type="button"
-                role="tab"
-                class="intent-tab"
-                aria-selected="false"
-                data-intent="campus"
-              >
-                Campus Lead
-              </button>
-              <button
-                type="button"
-                role="tab"
-                class="intent-tab"
-                aria-selected="false"
-                data-intent="join"
-              >
-                Join / Contact
-              </button>
+          <div>
+            <p class="closing-lead-note">Send a short, non-confidential brief. We’ll check interest before introducing you.</p>
+            <div class="closing-cta-buttons">
+              <a class="btn btn-dark" href="mailto:admin@kilai.tech?subject=Kilai%20introduction%20request">Request an introduction &rarr;</a>
+              <a class="btn btn-cream-outline" href="mailto:admin@kilai.tech?subject=Kilai%20offer%20to%20help">Offer a skill</a>
             </div>
-
-            <input type="hidden" id="intent-input" name="intent" value="requirement" />
-
-            <div class="form-field">
-              <label for="name-input">Your name</label>
-              <input
-                type="text"
-                id="name-input"
-                name="name"
-                autocomplete="name"
-                placeholder="Full name"
-                required
-              />
-            </div>
-
-            <div class="form-field">
-              <label for="email-input">Email address</label>
-              <input
-                type="email"
-                id="email-input"
-                name="email"
-                autocomplete="email"
-                placeholder="you@example.com"
-                required
-              />
-            </div>
-
-            <div class="form-field">
-              <label for="note-input" id="note-label">Share your need</label>
-              <textarea
-                id="note-input"
-                name="note"
-                rows="3"
-                placeholder="Tell us what you are looking for — a person, skill, service, collaborator or opportunity"
-                required
-              ></textarea>
-            </div>
-
-            <div class="form-actions">
-              <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
-                Submit a Requirement
-              </button>
-            </div>
-
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          </form>
+            <p style="margin:20px 0 0;overflow-wrap:anywhere"><a style="text-decoration:underline" href="mailto:admin@kilai.tech">admin@kilai.tech</a></p>
+          </div>
         </div>
       </div>
     </section>
   </main>
-
-  <!-- 10. FOOTER -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -895,34 +708,23 @@
             <li><a href="#what-is-kilai">About Kilai</a></li>
             <li><a href="#how-it-works">How It Works</a></li>
             <li><a href="students.html">Student Network</a></li>
-            <li><a href="#get-started" data-select-intent="join">Join the Network</a></li>
+            <li><a href="#get-started">Contact Kilai</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h3 class="footer-heading">Connect</h3>
-          <ul role="list">
-            <li><a href="#get-started" data-select-intent="requirement">Submit a Requirement</a></li>
-            <li><a href="#get-started" data-select-intent="capabilities">Offer Your Capabilities</a></li>
-            <li><a href="#get-started" data-select-intent="campus">Campus Lead Application</a></li>
-            <li><a href="#get-started" data-select-intent="join">Contact Us</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h3 class="footer-heading">Follow Us</h3>
-          <ul role="list">
-            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-            <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-          </ul>
+          <h3 class="footer-heading">Contact</h3>
+          <a style="overflow-wrap:anywhere" href="mailto:admin@kilai.tech">admin@kilai.tech</a>
         </div>
       </div>
     </div>
-
     <div class="container footer-bottom">
-      <p class="footer-copy">&copy; 2026 Kilai. All rights reserved.</p>
+      <p class="footer-copy">&copy; 2027 Kilai. All rights reserved.</p>
       <p class="footer-motto"><em>Different people. Shared possibilities.</em></p>
     </div>
   </footer>
 
   <script src="main.js" defer></script>
+  <script src="radio.js" defer></script>
+  <script src="founders.js" defer></script>
 </body>
 </html>

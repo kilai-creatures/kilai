@@ -1,0 +1,62 @@
+#hero .hero-title-solo{font-size:clamp(40px,5.07vw,72px)}
+.student-entry{display:inline-flex;align-items:center;gap:7px;min-height:39px;padding:0 14px;background:#acd4bd;border:2px solid var(--espresso);box-shadow:3px 3px var(--espresso);border-radius:30px;font:700 13px var(--font-sans);white-space:nowrap;color:var(--espresso)}
+.student-entry:hover{background:#ffd38c}
+.campus-invite{display:inline-block;position:relative;pointer-events:auto;margin-top:25px;font:500 15px/1.5 var(--font-sans);color:var(--espresso)}
+.campus-invite strong{color:#8e3413;text-decoration:underline;text-underline-offset:4px}
+.hero-ink{position:relative;display:inline-block}
+.hero-ink svg{position:absolute;bottom:-.22em;left:4%;width:95%;height:.29em;pointer-events:none}
+#hero .hero-title-solo{margin-bottom:34px}
+.radio-top .radio-grille{display:flex;align-items:center;justify-content:center;gap:3px;height:23px;background:none;overflow:hidden}
+.radio-grille i{display:block;flex:1 1 3px;max-width:5px;min-width:1px;background:#372218;height:100%;border-radius:4px;transform:scaleY(var(--level))}
+@media(prefers-reduced-motion:no-preference){
+  .hero-ink path{stroke-dasharray:1;animation:ink-in .9s .48s ease-out backwards}
+  .hero-copy-centered>*,#kilai-radio{animation:founder-in .65s cubic-bezier(.18,.8,.22,1) backwards}
+  #kilai-radio{animation-delay:.26s}
+  .hero-copy-centered>.hero-subnote{animation-delay:.12s}
+  .hero-copy-centered>.hero-actions{animation-delay:.19s}
+  .hero-copy-centered>.campus-invite{animation-delay:.26s}
+  .radio-grille i{animation:equalize .65s var(--delay) ease-in-out 6 alternate}
+  .student-entry svg,.campus-invite strong{transition:transform .25s}
+  .student-entry:hover svg{transform:translateY(-3px) rotate(-12deg)}
+  @keyframes ink-in{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+  @keyframes founder-in{from{opacity:0;transform:translateY(19px)}to{opacity:1;transform:none}}
+  @keyframes equalize{0%{transform:scaleY(.14)}45%{transform:scaleY(var(--level))}80%{transform:scaleY(.38)}100%{transform:scaleY(var(--level))}}
+}
+@media(max-width:1110px){.site-header .nav-links{display:none}.site-header .menu-trigger{display:inline-flex}}
+@media(max-width:640px){
+  .site-header .nav-cta{display:none}
+  .site-header .nav-container{gap:6px;width:94%}
+  .site-header .brand-mark{gap:4px}
+  .site-header .brand-logo-img{width:30px}
+  .site-header .nav-right{gap:9px}
+  .site-header .menu-trigger{padding:0 8px}
+  .student-entry{font-size:12px;gap:4px;padding:0 9px}
+  .student-entry svg{width:17px}
+  .campus-invite{font-size:14px;margin-top:20px}
+  #hero .hero-title-solo{margin-bottom:24px}
+}
+@media(max-width:360px){.site-header .menu-trigger span{display:none}}
+#hero .hero-title-solo:before{content:"KILAI   /   FOUNDER NETWORK";display:block;letter-spacing:.1em;font:700 13px var(--font-mono);color:#953c1d;margin-bottom:24px;text-shadow:none}
+#founder-examples,.founder-faq{padding:clamp(48px,7vw,108px) 0;border-block:2px solid var(--espresso)}
+#founder-examples{background:#efbb79;color:var(--espresso)}
+.brief-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,92px);align-items:center}
+.brief-tag{font:700 13px var(--font-mono);letter-spacing:.07em}
+.brief-layout h2{font:800 clamp(40px,4vw,65px)/1.04 var(--font-display);margin:18px 0;letter-spacing:-.04em}
+.brief-layout p{line-height:1.55;font-size:17px}
+.brief-layout h3{font:800 clamp(25px,2.4vw,38px)/1.1 var(--font-display);margin:10px 0}
+.brief-picker{margin-top:30px;display:grid;gap:10px}
+.brief-picker button{border:2px solid var(--espresso);text-align:left;padding:14px 18px;border-radius:8px;font:700 17px var(--font-sans);color:inherit;background:transparent;cursor:pointer;transition:transform .2s}
+.brief-picker button:hover{transform:translateX(4px)}
+.brief-picker button[aria-pressed=true]{background:var(--espresso);color:var(--cream)}
+.brief-picker button[aria-pressed=true]:after{content:'↗';float:right}
+.brief-sheet{background:#fff5df;border:3px solid;padding:clamp(20px,3vw,42px);box-shadow:7px 8px #392216;border-radius:15px}
+.brief-sheet svg{display:block;width:100%;max-height:144px;margin:10px auto}
+.brief-sheet blockquote{border-left:4px solid #b64a22;padding-left:18px;margin:24px 0;font:italic 700 19px/1.45 var(--font-display)}
+.founder-faq{background:#392216;color:var(--cream)}
+.founder-faq em{color:#f3ae61}
+.founder-faq details{padding:18px 0;border-bottom:1px solid #ffffff45}
+.founder-faq summary{cursor:pointer;font-size:19px;font-weight:bold}
+.founder-faq p{margin:14px 0 0}
+.founder-faq a{text-decoration:underline;color:#ffca88}
+@media(max-width:980px){#hero .hero-title-solo{font-size:min(8.5vw,59px)}.brief-layout{grid-template-columns:1fr}.brief-picker button{font-size:15px;padding:12px}.brief-sheet .btn{white-space:normal}.brief-tag{font-size:11px}}
+@media(max-width:500px){#hero .hero-title-solo:before{font-size:11px;margin-bottom:16px}.brief-sheet{box-shadow:4px 5px #392216}}

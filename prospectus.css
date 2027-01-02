@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+:root{--ink:#29190f;--paper:#fff2d9;--rust:#ac3916}
+body{margin:0;font:17px/1.55 "Space Grotesk",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit;text-underline-offset:5px;font-weight:700}
+header,section{border-bottom:2px solid var(--ink)}
+nav,.wrap{width:min(90%,1170px);margin:auto}
+nav,.brand,.buttons{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+nav{padding:14px 0;font-size:15px}
+nav a{text-decoration:none}
+.brand{font:bold 22px Fraunces,serif;gap:9px;margin-right:auto}
+section{padding:clamp(46px,7vw,105px) 0}
+.cover{background:linear-gradient(#fae6c5b0,#f6d9a6ab),url(assets/kilai-sky-bg.webp) center/cover}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(35px,7vw,106px);align-items:center}
+h1,h2,h3,.poster strong{font:800 clamp(38px,4.3vw,65px)/1.04 Fraunces,serif;letter-spacing:-.045em;margin:16px 0 24px}
+h1{font-size:clamp(48px,7.4vw,111px)}
+h3,.cover h2,.poster strong{font-size:clamp(26px,2.6vw,38px)}
+em,.tag{color:var(--rust)}
+.tag{font:700 13px "Space Mono",monospace;letter-spacing:.1em}
+p{max-width:64ch}
+.buttons{margin-top:28px}
+.pill{display:inline-block;background:var(--ink);color:var(--paper);padding:13px 22px;border-radius:32px;text-decoration:none;box-shadow:3px 4px var(--rust)}
+.pill:hover{transform:translateY(-3px)}
+.poster{display:grid;text-align:center;justify-items:center;background:#ffca65;border:3px solid;border-radius:24px;box-shadow:8px 9px;transform:rotate(3deg);padding:28px;width:min(95%,430px);margin:auto}
+.poster img{width:75%;margin-top:16px;filter:drop-shadow(5px 5px 0 #ffffff88)}
+.dark{background:#392216;color:var(--paper)}
+.dark em,.dark .tag{color:#ffbd77}
+.mint{background:#abd7c6}
+.gold{background:#ffcf77}
+ul,ol,dl{list-style:none;margin:0;padding:0}
+ul li{padding:11px 0;border-bottom:1px solid #95684488}
+ul li:before{content:"✳";margin-right:12px}
+dl{display:grid;grid-template-columns:auto 1fr;font-size:16px}
+dt,dd{margin:0;border-top:1px solid #95684488;padding:11px 0}
+dt{font-weight:700;padding-right:16px}
+.programs,.gains{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;align-items:start}
+.programs{margin:36px 0}
+details{background:var(--paper);border:2px solid;border-radius:10px;box-shadow:3px 4px;padding:18px}
+summary{display:flex;justify-content:space-between;cursor:pointer;font-weight:700;font-size:19px;gap:12px}
+summary:after{content:"+"}
+details[open] summary:after{content:"−"}
+details[open]{background:#fffaf2}
+details a{font-size:15px;color:var(--rust)}
+ol{display:grid;grid-template-columns:repeat(7,1fr);margin-top:48px;counter-reset:stage;font-size:15px}
+ol li{position:relative;padding-right:12px;counter-increment:stage}
+ol li:before{content:counter(stage,decimal-leading-zero);display:grid;place-items:center;width:48px;height:48px;background:#ffbd77;border-radius:50%;font:700 16px "Space Mono",monospace;color:var(--ink)}
+ol li:not(:last-child):after{content:"";position:absolute;left:48px;right:0;top:24px;border-top:2px dashed #ffbd77}
+ol b{display:block;font-size:18px;margin:16px 0 6px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}details[open] p{animation:expand .25s ease-out}.poster{transition:transform .4s}.poster:hover{transform:rotate(-2deg)}@keyframes expand{from{opacity:0;transform:translateY(-6px)}}}
+@media(max-width:980px){ol{display:block}ol li{padding:0 0 26px 70px;min-height:70px}ol li:before{position:absolute;left:0;top:0}ol li:not(:last-child):after{top:48px;bottom:0;left:24px;border-left:2px dashed #ffbd77;border-top:none}ol b{margin:0}.split{grid-template-columns:1fr}.poster{max-width:325px}.poster img{width:58%}}
+@media(max-width:720px){nav{gap:10px}.brand{font-size:18px}.brand img{width:28px;height:auto}nav .pill{padding:10px 13px}nav>a:not(.brand,.pill){display:none}.programs,.gains{grid-template-columns:1fr}.gains{gap:0}dl{font-size:15px}dt{padding-right:10px}.buttons{gap:18px}summary{font-size:17px}}

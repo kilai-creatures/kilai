@@ -28,7 +28,7 @@ body.students-funky {
   z-index: 0;
   pointer-events: none;
   background-color: var(--k-brown);
-  background-image: linear-gradient(180deg, rgba(244, 232, 209, 0.2) 0%, rgba(74, 46, 32, 0.16) 100%), url("assets/kilai-sky-bg.jpg");
+  background-image: linear-gradient(180deg, rgba(244, 232, 209, 0.2) 0%, rgba(74, 46, 32, 0.16) 100%), url("assets/kilai-sky-bg.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

@@ -1,0 +1,56 @@
+html{scroll-padding-top:86px}
+.hero-title-solo{font-size:clamp(32px,8.2vw,112px);line-height:1.02}
+.hero-subnote-solo{max-width:52ch}
+.hero-copy-centered{width:100%;min-width:0}
+#club-journey{position:relative;background:#462919;color:#fff1d5;padding:clamp(54px,7vw,110px) 0;border-block:3px solid var(--espresso)}
+.journey-layout{display:grid;grid-template-columns: .83fr 1.17fr;gap:clamp(32px,6vw,92px);align-items:center}
+.route-stamp,#journey-count{font:700 13px/1.5 var(--font-mono);color:#ffbd77}
+.route-stamp{letter-spacing:.08em}
+.journey-intro h2{font:800 clamp(44px,5.6vw,84px)/.99 var(--font-display);letter-spacing:-.05em;color:inherit;margin:24px 0}
+.journey-intro em{color:#ffbd77}
+.journey-intro p{max-width:38ch;line-height:1.55;margin:0 0 20px}
+.journey-intro progress{display:block;width:min(100%,320px);height:10px;appearance:none;border:0;border-radius:8px;overflow:hidden;background:#795039;margin:32px 0 10px}
+progress::-webkit-progress-bar{background:#795039}
+progress::-webkit-progress-value{background:#ffbd77;transition:width .25s}
+progress::-moz-progress-bar{background:#ffbd77}
+.route-list{list-style:none;padding:0;margin:0;position:relative}
+.route-list li{position:relative}
+.route-list li:not(:last-child)::before{content:'';position:absolute;border-left:2px dashed #f4e8d18c;top:40px;bottom:-40px;left:24px}
+.route-list label{position:relative;display:grid;grid-template-columns:50px 1fr 28px;align-items:start;gap:20px;cursor:pointer;padding:17px 0;line-height:1.45;color:#efdbbf}
+.route-list strong{display:block;color:#fff1d5;font:700 clamp(19px,1.7vw,26px)/1.16 var(--font-sans);margin:0 0 6px}
+.stop-number{display:grid;place-items:center;background:#f4e8d1;color:#382218;border-radius:50%;height:50px;font:700 18px var(--font-mono);border:2px solid #1e140e;transition:transform .2s}
+.route-list input{grid-column:3;grid-row:1;width:24px;height:24px;accent-color:#f5aa56;margin:4px 0;cursor:pointer}
+.route-list input:checked+.stop-number{background:#ffad58}
+.route-list label:hover .stop-number{transform:rotate(-8deg) scale(1.08)}
+.route-list label:focus-within{outline:2px solid #ffbd77;outline-offset:5px}
+#student-contact{display:grid;gap:16px;min-width:0;color:#1e140e}
+#student-contact label{font-weight:700;display:grid;gap:6px;min-width:0}
+#student-contact :is(input,select,textarea){font:400 16px/1.4 var(--font-sans);width:100%;min-width:0;color:#1e140e;background:#fff7e7;border:2px solid #4a2e20;border-radius:8px;padding:10px}
+#student-contact small{font-size:14px;overflow-wrap:anywhere}
+#student-contact [hidden]{display:none!important}
+#registration,#receipt{display:grid;gap:16px;min-width:0}
+#registration h3{font-size:clamp(24px,3vw,34px);line-height:1.1}
+#registration :is(input,select,textarea):focus-visible{outline:3px solid #b75d23;outline-offset:2px}
+#student-contact small a{color:inherit;text-decoration:underline}
+#receipt{justify-items:start;width:100%}
+.receipt-check{display:grid;place-items:center;width:68px;height:68px;border:2px solid #4a2e20;border-radius:50%;background:#f6b65c;color:#241810;font-size:38px;font-weight:900;box-shadow:5px 5px 0 #4a2e20;animation:receipt-pop .5s cubic-bezier(.16,1.35,.35,1) both}
+#receipt h3{font-size:clamp(32px,5vw,52px);line-height:1.06}
+#receipt p{font-size:18px;line-height:1.5;max-width:38ch}
+@keyframes receipt-pop{from{opacity:0;transform:scale(.45) rotate(-24deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+#copy-draft{text-decoration:underline;font-weight:bold;color:inherit;cursor:pointer}
+@media(max-width:800px){
+.hero-press-seal{display:none}
+.spark-node{padding:10px 11px;font-size:11px}
+.spark-node[data-spark-node="Campus Clubs"]{left:73%!important}
+.hero-actions-solo .btn{max-width:100%;padding-inline:15px}
+.journey-layout{grid-template-columns:1fr;gap:14px}
+.route-list label{gap:11px;font-size:15px;grid-template-columns:40px 1fr 24px}
+.route-list li:not(:last-child)::before{left:19px}
+.stop-number{height:40px;font-size:15px}
+.hero-title-solo{font-size:9.3vw}
+.hero-actions-solo .btn{white-space:normal}
+.hero-copy-centered{padding:38px 0}
+.hero-title-solo .hero-line-nowrap{white-space:normal}
+#student-contact{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

@@ -259,9 +259,7 @@ textarea {
   top: 0;
   z-index: 60;
   height: var(--header-height);
-  background-color: rgba(244, 232, 209, 0.94);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background-color: var(--cream);
   border-bottom: 2px solid var(--espresso);
 }
 
@@ -2212,3 +2210,5 @@ textarea {
     animation-duration: 0.01ms !important;
   }
 }
+
+.footer-columns{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}

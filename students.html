@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#4a2e20" />
   <link rel="icon" type="image/png" href="assets/kilai-logo-brown.png" />
-  <title>Kilai Student Network — Your campus is just the beginning.</title>
+  <title>Kilai Student Network | Campus Clubs and Startup Projects</title>
   <meta
     name="description"
-    content="Through the Kilai Student Network, we aim to connect students with startups, industry opportunities, collaborative projects and communities beyond their campuses."
+    content="Start a Kilai club at your college, swap skills with classmates, explore startup projects and follow a five-step guide to your first meetup."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,6 +18,22 @@
   />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="students-funky.css" />
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kilai Student Network | Campus Clubs and Startup Projects">
+  <meta property="og:description" content="Start a Kilai club at your college, swap skills with classmates, explore startup projects and follow a five-step guide to your first meetup.">
+  <meta property="og:image" content="https://clubmanger-c6b3d.web.app/assets/kilai-card-community.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="launch.css">
+  <link rel="stylesheet" href="club.css">
+  <link rel="stylesheet" href="pass.css">
+  <link rel="stylesheet" href="pass-motion.css">
+  <link rel="canonical" href="https://clubmanger-c6b3d.web.app/students.html">
+  <meta property="og:url" content="https://clubmanger-c6b3d.web.app/students.html">
+  <meta property="og:site_name" content="Kilai">
+  <meta name="twitter:title" content="Kilai Student Network | Campus Clubs and Startup Projects">
+  <meta name="twitter:description" content="Start a Kilai club at your college, swap skills with classmates, explore startup projects and follow a five-step guide to your first meetup.">
+  <meta name="twitter:image" content="https://clubmanger-c6b3d.web.app/assets/kilai-card-community.webp">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://clubmanger-c6b3d.web.app/#organization","name":"Kilai","url":"https://clubmanger-c6b3d.web.app/","email":"admin@kilai.tech","logo":"https://clubmanger-c6b3d.web.app/assets/kilai-logo-brown.png"},{"@type":"WebSite","@id":"https://clubmanger-c6b3d.web.app/#website","name":"Kilai","url":"https://clubmanger-c6b3d.web.app/","publisher":{"@id":"https://clubmanger-c6b3d.web.app/#organization"}},{"@type":"WebPage","name":"Kilai Student Network | Campus Clubs and Startup Projects","url":"https://clubmanger-c6b3d.web.app/students.html","description":"Start a Kilai club at your college, swap skills with classmates, explore startup projects and follow a five-step guide to your first meetup.","inLanguage":"en","isPartOf":{"@id":"https://clubmanger-c6b3d.web.app/#website"}}]}</script>
 </head>
 <body class="students-funky">
   <!-- Non-scrollable Fixed Warm Sky Background -->
@@ -55,7 +71,7 @@
     <nav class="nav-container" aria-label="Student page navigation">
       <div class="nav-cluster-left">
         <a href="index.html" class="nav-pill">&larr; Main Network</a>
-        <a href="#student-building" class="nav-pill">What We’re Building</a>
+        <a href="club.html" class="nav-pill">KILAI Club</a>
       </div>
 
       <a href="#student-hero" class="center-emblem-link" aria-label="Kilai Student Network">
@@ -70,8 +86,8 @@
       </a>
 
       <div class="nav-cluster-right">
-        <a href="clubs.html" class="nav-pill nav-pill-ochre">Club Portal</a>
-        <div data-auth-slot></div>
+        <a href="#student-explorer" class="nav-pill nav-pill-ochre">Explore Tracks</a>
+        
       </div>
 
       <button
@@ -109,10 +125,10 @@
 
       <ul class="drawer-links" role="list">
         <li><a href="index.html" class="drawer-link"><span class="mono-idx">&larr;</span> Main Network</a></li>
-        <li><a href="clubs.html" class="drawer-link"><span class="mono-idx">01</span> Club Portal</a></li>
+        <li><a href="club.html" class="drawer-link">KILAI Club &amp; Programs</a></li><li><a href="#club-journey" class="drawer-link">Club Journey</a></li><li><a href="#student-building" class="drawer-link"><span class="mono-idx">01</span> What We’re Building</a></li>
         <li><a href="#student-explorer" class="drawer-link"><span class="mono-idx">02</span> Tracks &amp; Builder</a></li>
         <li><a href="#campus-lead" class="drawer-link"><span class="mono-idx">03</span> Apply as Campus Lead</a></li>
-        <li><a href="login.html?returnTo=students.html%23campus-lead" class="drawer-link"><span class="mono-idx">04</span> Student Login</a></li>
+        
       </ul>
 
       <div class="drawer-actions">
@@ -129,68 +145,129 @@
           <h1 class="funky-hero-title" id="student-page-title">
             Your campus is<br /><span class="funky-hero-accent">just the beginning.</span>
           </h1>
-          <p class="hero-funky-copy">
-            We believe students shouldn’t have to wait until graduation to become part of the professional world. Through the Kilai Student Network, we aim to connect students with startups, industry opportunities, collaborative projects and communities beyond their campuses.
+          <p class="funky-hero-copy">
+            Flip through the campus passes. Pick a project, meet your people or start a club of your own.
           </p>
           <div class="hero-banner-actions">
-            <a href="clubs.html" class="btn-funky-primary">Open Club Portal &rarr;</a>
-            <a href="#campus-lead" class="btn-funky-ochre" data-select-intent="campus">Apply as Campus Lead</a>
+            <a class="btn-funky-ochre" href="#campus-lead">Register ↓</a>
+            <a href="club.html" class="btn-funky-primary">KILAI Club ↗</a>
+            <a href="#club-journey" class="btn-funky-ochre">Club Journey</a>
           </div>
         </div>
 
-        <!-- Upgraded Open-Sky Interactive Connection Bridge + Fox & Mini Cloud -->
-        <div class="hero-bridge-playground" id="hero-bridge-playground" aria-label="Interactive student connection bridge">
-          <div class="hero-spark-stage" id="hero-spark-stage">
-            <svg class="hero-spark-svg" id="hero-spark-svg" viewBox="0 0 480 340" aria-hidden="true">
-              <circle class="spark-orbit-ring" cx="240" cy="175" r="144" />
-              <circle class="spark-orbit-ring is-inner" cx="240" cy="175" r="94" />
-              <path class="spark-beam-shadow" id="spark-beam-shadow" d="M105 90 Q240 24 375 96" fill="none" />
-              <path class="spark-beam" id="spark-beam" d="M105 90 Q240 24 375 96" fill="none" />
-              <circle class="spark-end-dot" id="spark-end-a" cx="105" cy="90" r="8" />
-              <circle class="spark-end-dot" id="spark-end-b" cx="375" cy="96" r="8" />
-            </svg>
-
-            <div class="spark-hub-badge" id="spark-hub-badge" aria-hidden="true">
-              <img src="assets/kilai-logo-brown.png" width="457" height="411" alt="" />
+        <section class="pass-deck" aria-label="Choose your campus pass">
+          <div class="pass-stack">
+            <div class="pass-ticket">
+              <div class="pass-head"><span>✳ KILAI</span><span>CAMPUS PASS</span><span id="pass-no">01 / 04</span></div>
+              <div class="pass-main" aria-live="polite" aria-atomic="true">
+                <div class="pass-art">
+                  <svg class="pass-actor" viewBox="0 0 440 300" aria-hidden="true" stroke="#29190f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+                    <ellipse cx="220" cy="282" rx="116" ry="10" fill="#29190f" opacity=".17" stroke="none"/>
+                    <g class="pass-puppet">
+                      <g class="pass-tail">
+                        <path fill="#f27632" d="M258 249C323 288 376 217 358 144Q333 177 299 182Q252 193 258 249Z"/>
+                        <path fill="#fff2d2" d="M358 144Q333 177 299 182L315 205L327 191L342 217L362 198Q365 172 358 144Z"/>
+                      </g>
+                      <path fill="#f27632" d="M161 261Q161 152 220 154Q279 152 279 261Z"/>
+                      <path fill="#fff2d2" d="M184 260Q194 169 220 199Q246 169 256 260Z"/>
+                      <g fill="#753a23"><rect x="153" y="249" width="61" height="29" rx="14"/><rect x="226" y="249" width="61" height="29" rx="14"/></g>
+                      <g class="pass-arm left-paw" fill="#f27632"><path d="M180 199Q122 255 108 199Q103 170 130 184L164 179"/><circle cx="113" cy="184" r="20" fill="#fff2d2"/></g>
+                      <g class="pass-arm right-paw" fill="#f27632"><path d="M260 199Q318 255 332 199Q337 170 310 184L276 179"/><circle cx="327" cy="184" r="20" fill="#fff2d2"/></g>
+                      <g transform="translate(-20 -18)" class="pass-head-anchor"></g>
+                      <g class="pass-party">
+                        <path d="M176 78L205 9L251 67Z" fill="#ffcc49"/>
+                        <path d="M191 45l32-7m-36 24 47-8" stroke="#bf4120"/>
+                        <circle cx="205" cy="12" r="10" fill="#e95d32"/>
+                      </g>
+                    </g>
+                    <g class="pass-speed" stroke-width="8"><path d="M24 114h56m-68 33h43m-20 90h65"/></g>
+                    <g class="pass-cheers" fill="#ffcf48"><path d="M57 56l9 24 24 9-24 9-9 24-9-24-24-9 24-9Z"/><path d="M380 143l7 19 18 8-18 7-7 20-7-20-18-7 18-8Z"/></g>
+                    <g class="pass-pop" stroke-width="10"><path stroke="#b54221" d="M80 63l-21-16m288 76 28-17M109 146l-24 6"/><path stroke="#147667" d="M45 117l-24-7m139-69-9-24m151 33 14-22"/><path stroke="#f5a817" d="M101 89l-7-24m243 99 20 15M45 208l15-20"/></g>
+                  </svg>
+                  <span class="pass-stamp">AFTER<br>CLASS</span>
+                </div>
+                <h2 id="pass-title" class="pass-heading">Skill swap</h2>
+                <p id="pass-task" class="pass-copy">Teach a classmate one trick in ten minutes. Then trade places and learn something new.</p>
+              </div>
+              <div class="pass-stub">
+                <span class="pass-code" aria-hidden="true"></span>
+                <a id="pass-use" class="pass-cta" href="#campus-lead">Use this idea &darr;</a>
+              </div>
             </div>
-
-            <button type="button" class="spark-node is-selected" data-spark-node="Students" style="left: 20%; top: 22%;">
-              Students
-            </button>
-            <button type="button" class="spark-node is-selected" data-spark-node="Startups" style="left: 80%; top: 24%;">
-              Startups
-            </button>
-            <button type="button" class="spark-node" data-spark-node="Skills" style="left: 15%; top: 66%;">
-              Skills
-            </button>
-            <button type="button" class="spark-node" data-spark-node="Ideas" style="left: 50%; top: 82%;">
-              Ideas
-            </button>
-            <button type="button" class="spark-node" data-spark-node="Campus Clubs" style="left: 84%; top: 66%;">
-              Campus Clubs
-            </button>
           </div>
+          <div class="pass-controls">
+            <button id="pass-prev" type="button" aria-label="Previous campus pass">←</button>
+            <span class="pass-dots" aria-hidden="true"><i class="chosen"></i><i></i><i></i><i></i></span>
+            <button id="pass-next" type="button">Next pass →</button>
+          </div>
+        </section>
+      </div>
+    </section>
 
-          <div class="hero-spark-readout" id="hero-spark-readout" role="status" aria-live="polite">
-            <img
-              src="assets/kilai-mascot.png"
-              width="807"
-              height="840"
-              alt=""
-              class="hero-panda-peek"
-              id="hero-panda-peek"
-            />
-            <span class="spark-readout-tag" id="spark-readout-pair">STUDENTS &harr; STARTUPS</span>
-            <span class="spark-readout-msg" id="spark-readout-msg">A student might have the skills a startup needs — and startups have real opportunities.</span>
-            <div class="spark-readout-actions">
-              <button type="button" class="spark-mini-btn" id="spark-random-btn">Shuffle Match</button>
-              <a href="#campus-lead" class="spark-mini-btn is-accent" id="spark-send-btn" data-select-intent="campus">Use Match &darr;</a>
-            </div>
+    <section id="club-life" aria-labelledby="life-title">
+      <div class="container life-layout">
+        <div class="life-copy">
+          <p class="life-tag">AFTER CLASS &nbsp; ✷ &nbsp; KILAI CLUB</p>
+          <h2 id="life-title">What does a <br>Kilai Club <em>do?</em></h2>
+          <p>A Kilai Club brings students from different departments together to teach each other skills, build projects and meet founders. Pick an activity to try at your college. <a href="club.html#programs" style="text-decoration:underline">Explore our planned programs →</a></p>
+          <div class="life-options" role="group" aria-label="Choose a club activity">
+            <button type="button" aria-pressed="true">Skill swap</button>
+            <button type="button" aria-pressed="false">Build jam</button>
+            <button type="button" aria-pressed="false">Founder Q&amp;A</button>
+            <button type="button" aria-pressed="false">Demo day</button>
+          </div>
+        </div>
+        <div class="life-show" data-scene="0">
+          <button type="button" class="life-stage" aria-label="Let the fox pick another activity">
+            <span class="life-bubble">I teach Excel. You teach me how to exit Excel.</span>
+            <svg viewBox="0 0 480 260" aria-hidden="true" fill="none" stroke="#29190f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+              <path d="M0 0Q240 135 480 0" stroke-width="3"/>
+              <path fill="#e35c2b" d="M20 11l5 42 34-24zM373 47l32 26 6-39z"/>
+              <path fill="#ffda71" d="M78 37l9 43 31-30zM429 25l31 24 3-41z"/>
+              <g class="fox-body">
+                <path fill="#e65f26" d="M164 249q12-90 76-90t76 90"/>
+                <path fill="#fff2d2" d="M201 197l39 49 40-49"/>
+                <g class="fox-head">
+                  <path fill="#f27632" d="M158 143Q132 100 144 53Q183 58 201 93Q240 78 279 93Q297 58 336 53Q348 100 322 143L346 164Q302 211 240 215Q178 211 134 164Z"/>
+                  <path fill="#783f31" stroke="none" d="M157 75l11 45 18-19zM323 75l-11 45-18-19z"/>
+                  <path fill="#fff2d2" d="M134 164Q190 141 240 179Q290 141 346 164Q300 212 240 215Q180 212 134 164Z"/>
+                  <g class="fox-eyes" fill="#29190f">
+                    <ellipse cx="201" cy="139" rx="6" ry="10"/><ellipse cx="279" cy="139" rx="6" ry="10"/>
+                  </g>
+                  <path fill="#29190f" d="M227 170q13-7 26 0l-13 12z"/>
+                  <path d="M240 181q-9 15-21 5m21-5q9 15 21 5" stroke-width="4"/>
+                  <g class="prop specs" stroke-width="6"><circle cx="200" cy="137" r="25"/><circle cx="280" cy="137" r="25"/><path d="M225 136q15-10 30 0"/></g>
+                  <g class="prop cap" fill="#ffd15c"><path d="M174 105a66 52 0 01132 0z"/><rect x="161" y="98" width="158" height="15" rx="7"/><path d="M232 88V54h16v34"/></g>
+                  <g class="prop shades" fill="#29190f"><path d="M163 122h154l-10 33q-29 19-52-1l-10-24h-10l-10 24q-23 20-52 1z"/><path stroke="white" d="M188 144l12-13m73 13 12-13"/></g>
+                </g>
+              </g>
+              <g class="prop mic" transform="rotate(24 310 218)"><rect x="300" y="192" width="20" height="60" rx="9" fill="#ffcf52"/><circle cx="310" cy="184" r="22" fill="#fff2d2"/><path d="M289 184h42"/></g>
+              <path fill="#a9522a" d="M-5 237h490v29H-5z"/>
+              <g fill="#ffdfa8"><rect x="152" y="222" width="49" height="29" rx="14"/><rect x="279" y="222" width="49" height="29" rx="14"/></g>
+              <g class="life-stars" fill="#ffdc62"><path d="M82 125l7 23 21 7-21 7-7 23-7-23-21-7 21-7zM390 88l5 19 18 6-18 6-5 19-6-19-18-6 18-6z"/></g>
+            </svg>
+            <span class="life-shuffle">↻ Surprise me</span>
+          </button>
+          <div class="life-detail" aria-live="polite" aria-atomic="true">
+            <h3>Trade a skill in 20 minutes</h3>
+            <p>Pair up across departments. Spend ten minutes teaching a spreadsheet trick, then switch and learn how to edit a reel.</p>
           </div>
         </div>
       </div>
     </section>
-
+    <section id="club-journey" aria-labelledby="journey-heading">
+  <div class="container journey-layout">
+    <div class="journey-intro">
+      <span class="route-stamp">KILAI CLUB JOURNEY &nbsp; / &nbsp; 01–05</span>
+      <h2 id="journey-heading">Start a club<br><em>on campus.</em></h2>
+      <p>Tick each step as your team completes it. Need ideas? <a style="color:#ffbd77;text-decoration:underline" href="#club-life">Try a club activity ↑</a></p>
+      <progress max="5" value="0" aria-label="Club journey progress"></progress>
+      <p id="journey-count" role="status"></p>
+      <a class="btn-funky-ochre" data-lead href="#campus-lead">Apply as campus lead &rarr;</a>
+    </div>
+    <ol class="route-list"><li><label><input type="checkbox" value="0" aria-label="Find a focus"><span class="stop-number">01</span><span><strong>Find a focus</strong>Pick a shared interest and a first project. A design circle could start by improving the campus map.</span></label></li><li><label><input type="checkbox" value="1" aria-label="Gather a founding team"><span class="stop-number">02</span><span><strong>Gather a founding team</strong>Invite classmates who can host, organise and spread the word. Agree on a time everyone can meet.</span></label></li><li><label><input type="checkbox" value="2" aria-label="Plan your first session"><span class="stop-number">03</span><span><strong>Plan your first session</strong>Check campus permissions, choose a room and set a date. Decide what each person will take home.</span></label></li><li><label><input type="checkbox" value="3" aria-label="Introduce your club to Kilai"><span class="stop-number">04</span><span><strong>Introduce your club to Kilai</strong>Email your campus, team and first session idea. Ask for any mentors or collaborators you need.</span></label></li><li><label><input type="checkbox" value="4" aria-label="Host your first meetup"><span class="stop-number">05</span><span><strong>Host your first meetup</strong>Welcome new members, work on the project together and pick the next date before everyone leaves.</span></label></li></ol>
+  </div>
+</section>
     <!-- 02. "WHAT WE'RE BUILDING" — 3D COVERFLOW CAROUSEL OVER FIXED SKY -->
     <section class="coverflow-band" id="student-building" aria-labelledby="building-title">
       <div class="container">
@@ -204,7 +281,7 @@
         <div class="coverflow-stage" id="coverflow-stage">
           <article class="cf-card is-center" data-cf-idx="0">
             <div class="cf-media">
-              <img src="assets/kilai-card-community.jpg" alt="Campus community megaphone and pennants" class="is-full" />
+              <img loading="lazy" decoding="async" src="assets/kilai-card-community.webp" alt="Campus community megaphone and pennants" class="is-full" />
             </div>
             <div class="cf-footer">
               <div>
@@ -217,7 +294,7 @@
 
           <article class="cf-card is-next" data-cf-idx="1">
             <div class="cf-media cf-media-sunlit">
-              <img src="assets/kilai-mascot.png" alt="Kilai animated mascot" class="is-cutout" />
+              <img src="assets/kilai-mascot.webp" alt="Kilai animated mascot" class="is-cutout" />
             </div>
             <div class="cf-footer">
               <div>
@@ -230,7 +307,7 @@
 
           <article class="cf-card is-hidden-right" data-cf-idx="2">
             <div class="cf-media">
-              <img src="assets/kilai-card-circles.jpg" alt="Skill and interest-based circles" class="is-full" />
+              <img loading="lazy" decoding="async" src="assets/kilai-card-circles.webp" alt="Skill and interest-based circles" class="is-full" />
             </div>
             <div class="cf-footer">
               <div>
@@ -256,7 +333,7 @@
 
           <article class="cf-card is-hidden-right" data-cf-idx="4">
             <div class="cf-media">
-              <img src="assets/kilai-card-startups.jpg" alt="Student startups rocket and lightbulb" class="is-full" />
+              <img loading="lazy" decoding="async" src="assets/kilai-card-startups.webp" alt="Student startups rocket and lightbulb" class="is-full" />
             </div>
             <div class="cf-footer">
               <div>
@@ -269,7 +346,7 @@
 
           <article class="cf-card is-prev" data-cf-idx="5">
             <div class="cf-media cf-media-sunlit">
-              <img src="assets/kilai-cart-trolley.png" alt="Kilai student path cart" class="is-cutout" />
+              <img loading="lazy" decoding="async" src="assets/kilai-cart-trolley.webp" alt="Kilai student path cart" class="is-cutout" />
             </div>
             <div class="cf-footer">
               <div>
@@ -412,13 +489,13 @@
                   <strong id="cart-bill-total">0 / 4</strong>
                 </div>
                 <div class="receipt-total-row">
-                  <span>NETWORK ACCESS</span>
+                  <span>ENQUIRIES</span>
                   <strong>OPEN</strong>
                 </div>
               </div>
 
               <a href="#campus-lead" class="btn-funky-primary" style="width:100%;" id="cart-checkout-btn" data-select-intent="campus">
-                Apply with Selected Path &rarr;
+                Add path to form &rarr;
               </a>
 
               <div class="receipt-barcode" aria-hidden="true"></div>
@@ -434,8 +511,8 @@
                   <span></span>
                 </div>
                 <div class="cart-trolley-wrap" aria-hidden="true">
-                  <img
-                    src="assets/kilai-cart-trolley.png"
+                  <img loading="lazy" decoding="async"
+                    src="assets/kilai-cart-trolley.webp"
                     width="591"
                     height="640"
                     alt=""
@@ -507,7 +584,7 @@
       <div class="container meet-kilai-grid">
         <div class="meet-kilai-visual">
           <img
-            src="assets/kilai-mascot.png"
+            src="assets/kilai-mascot.webp"
             width="807"
             height="840"
             alt="Animated funky Gen-Z Red Panda Kilai mascot in bomber jacket and shades waving"
@@ -543,10 +620,10 @@
         <div>
           <span class="band-kicker" style="background:#e59c5b;">Bring Kilai to your campus</span>
           <h2 class="funky-section-title" id="campus-lead-title">
-            Become a part of building a connected student ecosystem.
+            Tell us what you want to build.
           </h2>
           <p class="funky-section-sub">
-            Whether you want to explore the Student Network, launch a student startup circle, or apply as a Campus Lead, share your details below.
+            Pick your path and register here. We’ll follow up by email about opportunities that match your interests.
           </p>
           <div class="lead-perks-grid">
             <div class="lead-perk-pill">Campus Communities</div>
@@ -557,103 +634,43 @@
 
           <!-- Delivered Shopping Cart Arriving Below Perks on GO -->
           <div class="delivered-cart-dock" id="delivered-cart-dock" hidden>
-            <img
-              src="assets/kilai-cart-trolley.png"
+            <img loading="lazy" decoding="async"
+              src="assets/kilai-cart-trolley.webp"
               width="591"
               height="640"
               alt="Delivered Kilai student path cart"
               class="delivered-cart-img"
             />
-            <span class="delivered-badge">DELIVERED TO FORM &check;</span>
+            <span class="delivered-badge">ADDED TO FORM &check;</span>
           </div>
         </div>
 
-        <form class="funky-lead-form" id="connect-form" novalidate>
-          <!-- Student Login Gate (Required Before Filling Form) -->
-          <div class="student-login-gate" id="student-login-gate">
-            <div class="login-gate-text">
-              <strong id="login-gate-title">Sign in before filling out your application</strong>
-              <span id="login-gate-sub">Use your Student Email or Google account to unlock &amp; pre-fill this form.</span>
-            </div>
-            <div class="login-gate-actions" id="login-gate-actions">
-              <a href="login.html?mode=google&returnTo=students.html%23campus-lead" class="gate-google-btn">
-                Continue with Google
-              </a>
-              <a href="login.html?returnTo=students.html%23campus-lead" class="gate-email-btn">
-                Student Login &rarr;
-              </a>
-            </div>
+        <div class="funky-lead-form" id="student-contact">
+          <iframe name="kilai-receipt" title="Google registration response" hidden></iframe>
+          <form method="post" action="https://docs.google.com/forms/d/e/1FAIpQLSf4PC5n9Kr6duJN7MxFvhXqNDRE4zp-3puWNPc_bQiarzvIlg/formResponse?embedded=true" target="kilai-receipt" id="registration">
+            <h3>Register with KILAI</h3>
+            <label>What would you like to join?
+              <select id="purpose" name="entry.1277678638" required>
+                <option>Student network</option><option>Campus lead application</option>
+                <option>Startup collaboration</option><option>KILAI Club programs</option>
+              </select>
+            </label>
+            <label>Full name<input id="name-input" name="entry.1522732996" required maxlength="70" autocomplete="name"></label>
+            <label>College or university<input id="college" name="entry.59632085" required maxlength="100" autocomplete="organization"></label>
+            <label>Email address<input type="email" name="entry.1717976233" required maxlength="254" autocomplete="email" pattern=".+@.+[.].+" title="Enter an email address like name@example.com"></label>
+            <label>Which skill or project interests you? (Optional)<textarea name="entry.1891078808" id="note-input" rows="3" maxlength="450"></textarea></label>
+            <small>We use Google Forms to save your details in a private Google Sheet. Paid projects depend on availability and readiness.</small>
+            <button type="submit" class="btn-funky-primary">Register with KILAI &rarr;</button>
+          </form>
+          <div id="receipt" hidden>
+            <span aria-hidden="true" class="receipt-check">✓</span>
+            <span class="band-kicker">You’re on your way</span>
+            <h3 id="receipt-title" tabindex="-1">Registration complete!</h3>
+            <p id="receipt-copy">Google has saved your details. The KILAI team can follow up about your interests and next steps.</p>
+            <button type="button" class="btn-funky-primary">Register another person</button>
           </div>
-
-          <fieldset class="student-form-fieldset" id="student-form-fieldset">
-          <div class="form-group-block">
-            <span class="form-block-label">01 · Your Role</span>
-            <input type="hidden" id="student-role-input" name="role" value="Student" />
-            <div class="funky-choice-row" role="radiogroup" aria-label="Select your student role">
-              <button type="button" class="funky-choice-pill is-active" data-role-pill="Student">Student</button>
-              <button type="button" class="funky-choice-pill" data-role-pill="Campus Lead">Campus Lead</button>
-              <button type="button" class="funky-choice-pill" data-role-pill="Student Founder">Student Founder</button>
-              <button type="button" class="funky-choice-pill" data-role-pill="Club Lead">Club Lead</button>
-            </div>
-          </div>
-
-          <div class="form-row-2">
-            <div class="form-field">
-              <label for="name-input">Your name</label>
-              <input type="text" id="name-input" name="name" autocomplete="name" placeholder="Full name" required />
-            </div>
-
-            <div class="form-field">
-              <label for="email-input">Email address</label>
-              <input type="email" id="email-input" name="email" autocomplete="email" placeholder="student@college.edu" required />
-            </div>
-          </div>
-
-          <div class="form-row-2">
-            <div class="form-field">
-              <label for="campus-input">College / University &amp; City</label>
-              <input type="text" id="campus-input" name="campus" placeholder="e.g., Anna University, Chennai" required />
-            </div>
-
-            <div class="form-field">
-              <label for="year-input">Department &amp; Year</label>
-              <input type="text" id="year-input" name="year" placeholder="e.g., B.Tech CSE · 3rd Year" />
-            </div>
-          </div>
-
-          <div class="form-group-block">
-            <span class="form-block-label">02 · Skills &amp; Interests (Tap to pick)</span>
-            <div class="funky-choice-row" aria-label="Select skills and interests">
-              <button type="button" class="funky-skill-chip" data-skill-chip="Tech & Dev">Tech &amp; Dev</button>
-              <button type="button" class="funky-skill-chip" data-skill-chip="Design & Media">Design &amp; Media</button>
-              <button type="button" class="funky-skill-chip" data-skill-chip="Startups & Venture">Startups &amp; Venture</button>
-              <button type="button" class="funky-skill-chip" data-skill-chip="Marketing & Growth">Marketing &amp; Growth</button>
-              <button type="button" class="funky-skill-chip" data-skill-chip="Research">Research</button>
-              <button type="button" class="funky-skill-chip" data-skill-chip="Events & Community">Events &amp; Community</button>
-            </div>
-          </div>
-
-          <div class="form-field">
-            <label for="portfolio-input">LinkedIn / GitHub / Portfolio (optional)</label>
-            <input type="url" id="portfolio-input" name="portfolio" placeholder="https://linkedin.com/in/..." />
-          </div>
-
-          <div class="form-field">
-            <label for="note-input" id="note-label">Explore the Kilai Student Network</label>
-            <textarea id="note-input" name="note" rows="3" placeholder="Share what you’re building, looking for, or how you want to bring Kilai to your campus" required></textarea>
-          </div>
-
-          <div class="form-actions">
-            <button type="submit" class="btn-funky-primary" style="width:100%;" id="submit-btn">
-              Join Student Network &rarr;
-            </button>
-          </div>
-          </fieldset>
-
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
+          <small>Having trouble? <a href="https://docs.google.com/forms/d/e/1FAIpQLSf4PC5n9Kr6duJN7MxFvhXqNDRE4zp-3puWNPc_bQiarzvIlg/viewform" target="_blank" rel="noopener noreferrer">Open Google Forms ↗</a> or email <a href="mailto:admin@kilai.tech">admin@kilai.tech</a>.</small>
+        </div></div></section>
   </main>
 
   <!-- Full-Screen Footer + Giant Edge-to-Edge KILAI Brand -->
@@ -684,21 +701,15 @@
             <li><a href="index.html#get-started">Submit a Requirement</a></li>
             <li><a href="#campus-lead" data-select-intent="capabilities">Offer Your Capabilities</a></li>
             <li><a href="#campus-lead" data-select-intent="campus">Campus Lead Application</a></li>
-            <li><a href="index.html#get-started">Contact Us</a></li>
+            <li><a href="mailto:admin@kilai.tech">admin@kilai.tech</a></li>
           </ul>
         </div>
-        <div class="footer-col">
-          <h3 class="footer-heading">Follow Us</h3>
-          <ul role="list">
-            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-            <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-          </ul>
-        </div>
+        
       </div>
     </div>
 
     <div class="container footer-bottom">
-      <p class="footer-copy">&copy; 2026 Kilai. All rights reserved.</p>
+      <p class="footer-copy">&copy; 2027 Kilai. All rights reserved.</p>
       <p class="footer-motto"><em>Different people. Shared possibilities.</em></p>
     </div>
 
@@ -710,11 +721,9 @@
     </div>
   </footer>
 
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js" defer></script>
-  <script src="firebase-config.js" defer></script>
-  <script src="auth.js" defer></script>
-  <script src="main.js" defer></script>
+  <script src="journey.js" defer></script>
+  <script src="club-life.js" defer></script>
+  <script src="student.js" defer></script>
+  <script src="pass.js" defer></script>
 </body>
 </html>
